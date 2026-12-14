@@ -1,0 +1,1 @@
+{"private":true,"type":"module","scripts":{"export-banner":"node scripts/export-banner.mjs"},"devDependencies":{"playwright":"1.57.0"}}

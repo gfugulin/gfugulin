@@ -1,0 +1,7 @@
+# Neural brain renderer
+
+`createNeuralBrain(options)` creates seeded 3D geometry and returns `draw(ctx, width, height, phase)`. Phase runs from 0 to 1; 0 and 1 produce the same frame. The Canvas renderer has no framework or runtime dependencies. Options include `particleCount`, `connectionDensity`, `rotationSpeed`, `pulseFrequency`, `lighting`, `seed`, `centerX`, `centerY`, `scale`, and `colors` (`connection`, `active`, `highlight`). Use integer rotation and pulse frequencies to preserve the loop.
+
+For a React or Next.js client component, call `mountNeuralBrain(canvas, options)` in an effect and return its cleanup function. It honors `prefers-reduced-motion` and redraws a still when the preference is enabled. Size the canvas in device pixels and apply CSS dimensions separately as appropriate for the host application.
+
+The banner composition is separate in `scripts/banner.js`. To reproduce the assets, install Node.js, Playwright and its Chromium browser (`npm install` and `npx playwright install chromium`), and install FFmpeg on PATH. Run `npm run export-banner` from the repository root. The pipeline renders 180 deterministic frames at 20 fps, then encodes a 12 fps, nine-second GIF with an optimized palette and a matching first-frame PNG. Set `CHROME_PATH` or `FFMPEG_PATH` to use specific installed binaries. The GIF itself cannot respond to reduced-motion preferences on GitHub; the profile provides a static PNG link.

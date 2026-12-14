@@ -1,8 +1,13 @@
-![Gustavo Fugulin — Building technology with purpose. Applied AI, software engineering and product development in São Paulo, Brazil.](assets/profile-banner.svg)
+![Animated neural brain beside the text Gustavo Fugulin: Building technology with purpose, applied AI, software engineering and product development in São Paulo, Brazil.](assets/profile-banner.gif)
+
+[View the static banner](assets/profile-banner.png)
 
 # Gustavo Fugulin
 
-**Building technology with purpose.**  
+**Building technology with purpose.**
+
+Applied AI · Software Engineering · Product Development
+
 São Paulo, Brazil · [LinkedIn](https://www.linkedin.com/in/gustavo-fugulin/) · [GitHub](https://github.com/gfugulin)
 
 ## About me
