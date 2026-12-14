@@ -39,7 +39,7 @@ Entrepreneurship, business automation, digital transformation and technology-dri
 
 ### [Personal Finance](https://github.com/gfugulin/personal-finance)
 
-A mobile-first personal finance and tax organization application designed around Open Finance integration, financial analytics and personal financial management.
+A mobile-first personal finance and tax organization project, with an MVP and specifications designed around Open Finance integration, financial analytics and personal financial management.
 
 **Technologies:** TypeScript, Next.js, React, Supabase, PostgreSQL, Pluggy, Recharts and Vitest.
 
@@ -60,8 +60,7 @@ An AI-powered legal document simplification project designed to make legal infor
 
 An innovation and prototyping project addressing student dropout and retention in distance education.
 
-**Technologies:** TypeScript, Next.js, frontend and backend development.  
-[Explore the Vitru demo](https://vitru-amber.vercel.app)
+**Technologies:** TypeScript, Next.js, frontend and backend development.
 
 ## Technology stack
 
@@ -95,3 +94,4 @@ Bachelor's Degree in Computer Science
 
 - [Connect with Gustavo on LinkedIn](https://www.linkedin.com/in/gustavo-fugulin/)
 - [Explore Gustavo's GitHub repositories](https://github.com/gfugulin)
+
